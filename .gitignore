@@ -1,0 +1,18 @@
+# macOS system files
+.DS_Store
+
+# Go binaries and builds
+server/mini-dropbox
+server/server
+
+# Application local storage data
+server/data/
+
+# Temporary test files
+server/test_file.txt
+server/retrieved_file_8001.txt
+server/retrieved_file_8002.txt
+
+# Log files
+server/*.log
+*.log
